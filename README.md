@@ -30,9 +30,6 @@ This repository documents my hands-on cybersecurity learning experience through 
 - Wireshark
 - Security Event Logs
 
-## 📚 Repository Structure
-
-- `Day-01-Who-Is-Home/` – Day 1 learning documentation.
 
 ## ⚠️ Disclaimer
 
