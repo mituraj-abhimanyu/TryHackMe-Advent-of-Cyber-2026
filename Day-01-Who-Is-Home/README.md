@@ -78,4 +78,15 @@ I also learned why monitoring account creation and successful logon events is im
 **Status:** Day 1 Documentation  
 **Learning Journey:** TryHackMe Advent of Cyber 2026
 
+## 📸 Lab Screenshots
+
+
+<img width="1891" height="905" alt="image" src="https://github.com/user-attachments/assets/8606322e-3090-4eba-b8df-773a25cd5114" />
+
+<img width="1900" height="890" alt="Screenshot 2026-12-01 100812" src="https://github.com/user-attachments/assets/05e5cdb1-3222-4848-8092-5905001ab9ff" />
+
+<img width="1881" height="907" alt="Screenshot 2026-12-01 224626" src="https://github.com/user-attachments/assets/5e678b0c-5813-42c5-a8eb-4bab771ca1f7" />
+
+
+
 *These are my own learning notes. No challenge flags, credentials, or proprietary room answers are included.*
