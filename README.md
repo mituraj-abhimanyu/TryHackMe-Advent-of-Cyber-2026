@@ -16,7 +16,11 @@ This repository documents my hands-on cybersecurity learning experience through 
 
 | Day | Room | Topics | Status |
 |---|---|---|---|
-| Day 01 | Who's Home? | Windows User Accounts & Security Monitoring | In Progress |
+| Day 01 | Who's Home? | Windows User Accounts & Security Monitoring | Completed |
+| Day 02 | Key Under the Mat | Password Security & Authentication | Completed |
+| Day 03 | Gone Phishing | Phishing Detection & Email Security | Completed |
+| Day 04 | /home Alone | Linux CLI Fundamentals | Completed |
+| Day 05 | Open House | OSINT & Information Gathering | In Progress |
 
 ## 🛠️ Tools & Technologies
 
